@@ -1,16 +1,53 @@
 # MP4StudioPro
-简介：
-一款开源的MP4格式转换工具，基于windows批处理，调用开源项目FFempeg命名完成文件格式转换操作/An open-source MP4 format conversion tool, based on Windows batch processing, that utilizes the open-source project FFmpeg to complete file format conversion operations.
-使用方法：
-❶解压工具包后找到bin目录
-❷找到bin目录下的toolsVx.x.bat
-❸双击该文件
-❹在主菜单中选择需要进行的操作所对应的序号。
-b站教程：https://www.bilibili.com/video/BV1PeKGzgEza/?vd_source=2b27d3d7096ee9b8e89ce2f7be8fdf27
-国内链接：https://huanglinran.lanzouu.com/b00wmse57a
-密码:bibo
-特别谢鸣：
-FFempeg：一个完整的跨平台解决方案，用于录制、转换和流式传输音频和视频。
-本项目基于https://github.com/BtbN/FFmpeg-Builds/releases
 
+一个开源的 MP4 格式转换工具，基于 Windows 批处理，调用开源项目 FFmpeg 完成文件格式转换。
 
+An open-source MP4 format conversion tool, built on Windows batch scripting and powered by FFmpeg.
+
+![license](https://img.shields.io/badge/license-MIT-blue.svg)
+
+## 功能特性 / Features
+
+- 🎯 **多格式转换**：支持 MP4、MKV、AVI、MOV、WEBM 及 MP3、WAV、FLAC 等音频格式
+- ⚡ **批量处理**：一次拖入多个文件，自动批量转换
+- 🧠 **智能编码**：自动检测能否直接复制音轨，无需重编码时免转码提速
+- 🖥️ **GPU 加速检测**：自动识别 CUDA / DXVA2 / QSV 硬件加速
+- 📊 **实时进度条**：单文件 / 多文件独立进度显示与动画
+- ⏱️ **时间估算**：基于文件大小与编码方式预估处理时间
+- 🔧 **高度可定制**：自定义 FFmpeg 路径与参数，满足高级需求
+- 📝 **完整日志**：自动记录每次转换过程，便于追踪与排错
+- 📁 **智能管理**：文件预览、批量重命名、完成后自动打开输出目录
+
+## 使用方法 / Usage
+
+1. 下载工具包并解压
+2. 双击运行根目录下的 `tool.bat`
+3. 在主菜单中选择需要进行的操作所对应的序号
+
+> 需要本地已安装 FFmpeg，或在主菜单「FFmpeg 地址管理」中设置 FFmpeg 可执行文件路径。
+
+## 依赖 / Dependencies
+
+本项目基于 [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases) 的 FFmpeg 构建，FFmpeg 是一个完整的跨平台音频视频录制、转换与流媒体解决方案。
+
+## 视频教程 / Tutorial
+
+- B 站教程：[点击观看](https://www.bilibili.com/video/BV1PeKGzgEza/?vd_source=2b27d3d7096ee9b8e89ce2f7be8fdf27)
+
+## 下载 / Download
+
+- 国内网盘链接：[https://huanglinran.lanzouu.com/b00wmse57a](https://huanglinran.lanzouu.com/b00wmse57a)
+- 提取码：`bibo`
+
+## 版本历史 / Changelog
+
+详见 [更新日志.txt](更新日志.txt)。当前版本：**V3.0**
+
+## 致谢 / Credits
+
+- [FFmpeg](https://ffmpeg.org)：跨平台音频视频处理解决方案
+- [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds)：本项目使用的 FFmpeg 构建版本
+
+## 开源协议 / License
+
+[MIT](LICENSE)
