@@ -1,17 +1,17 @@
 # MP4StudioPro
 
-一个开源的 MP4 格式转换工具，基于 Windows 批处理，调用开源项目 FFmpeg 完成文件格式转换。
+一个开源的 MP4 格式转换工具，支持 **Windows / Linux** 双平台，调用开源项目 FFmpeg 完成文件格式转换。
 
-An open-source MP4 format conversion tool, built on Windows batch scripting and powered by FFmpeg.
+An open-source MP4 format conversion tool, supporting **Windows / Linux**, powered by FFmpeg.
 
 ![license](https://img.shields.io/badge/license-GPLv3-blue.svg)
 
 ## 功能特性 / Features
 
 - 🎯 **多格式转换**：支持 MP4、MKV、AVI、MOV、WEBM 及 MP3、WAV、FLAC 等音频格式
-- ⚡ **批量处理**：一次拖入多个文件，自动批量转换
+- ⚡ **批量处理**：一次输入多个文件，自动批量转换
 - 🧠 **智能编码**：自动检测能否直接复制音轨，无需重编码时免转码提速
-- 🖥️ **GPU 加速检测**：自动识别 CUDA / DXVA2 / QSV 硬件加速
+- 🖥️ **GPU 加速检测**：Windows 识别 CUDA / DXVA2 / QSV；Linux 识别 CUDA / VAAPI / VDPAU / QSV
 - 📊 **实时进度条**：单文件 / 多文件独立进度显示与动画
 - ⏱️ **时间估算**：基于文件大小与编码方式预估处理时间
 - 🔧 **高度可定制**：自定义 FFmpeg 路径与参数，满足高级需求
@@ -20,11 +20,25 @@ An open-source MP4 format conversion tool, built on Windows batch scripting and 
 
 ## 使用方法 / Usage
 
+### Windows
 1. 下载工具包并解压
 2. 双击运行根目录下的 `tool.bat`
 3. 在主菜单中选择需要进行的操作所对应的序号
 
-> 需要本地已安装 FFmpeg，或在主菜单「FFmpeg 地址管理」中设置 FFmpeg 可执行文件路径。
+### Linux
+1. 下载工具包并解压
+2. 打开终端，进入工具目录并赋予可执行权限：
+   ```bash
+   cd MP4StudioPro
+   chmod +x tool.sh
+   ```
+3. 运行脚本：
+   ```bash
+   ./tool.sh
+   ```
+4. 在主菜单中选择需要进行的操作所对应的序号
+
+> 需要本地已安装 FFmpeg（Windows / Linux 均可通过系统包管理器或官网安装），或在主菜单「FFmpeg 地址管理」中设置 FFmpeg 可执行文件路径。Linux 依赖 `bash` 与 `ffmpeg`。
 
 ## 依赖 / Dependencies
 
@@ -41,7 +55,7 @@ An open-source MP4 format conversion tool, built on Windows batch scripting and 
 
 ## 版本历史 / Changelog
 
-详见 [更新日志.txt](更新日志.txt)。当前版本：**V3.0**
+详见 [更新日志.txt](更新日志.txt)。当前版本：**V3.0（正式版，支持 Windows / Linux）**
 
 ## 致谢 / Credits
 
