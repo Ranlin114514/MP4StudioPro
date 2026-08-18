@@ -4,7 +4,7 @@
 
 An open-source MP4 format conversion tool, built on Windows batch scripting and powered by FFmpeg.
 
-![license](https://img.shields.io/badge/license-MIT-blue.svg)
+![license](https://img.shields.io/badge/license-GPLv3-blue.svg)
 
 ## 功能特性 / Features
 
@@ -50,4 +50,4 @@ An open-source MP4 format conversion tool, built on Windows batch scripting and 
 
 ## 开源协议 / License
 
-[MIT](LICENSE)
+[GPL-3.0](LICENSE)
